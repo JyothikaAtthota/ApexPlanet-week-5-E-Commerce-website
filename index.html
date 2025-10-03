@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyShop - E-commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="logo">
+      <img src="images\logo.jpg.png" alt="MyShop Logo">
+      <h1>MyShop</h1>
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Cart</a>
+    </nav>
+  </header>
+
+  <!-- Product Section -->
+  <section class="products">
+    <h2>Our Products</h2>
+    <div class="product-list">
+      <div class="product">
+        <img src="images\shoe.jpg.png" alt="Shoe" loading="lazy">
+        <h3>Sport Shoes</h3>
+        <p>₹1500</p>
+        <button onclick="addToCart('Sport Shoes',1500)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="images\watch.jpg.png" alt="Watch" loading="lazy">
+        <h3>Smart Watch</h3>
+        <p>₹2000</p>
+        <button onclick="addToCart('Smart Watch',2000)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="images\bag.jpg.png" alt="Bag" loading="lazy">
+        <h3>Travel Bag</h3>
+        <p>₹1200</p>
+        <button onclick="addToCart('Travel Bag',1200)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Section -->
+  <section class="cart">
+    <h2>Shopping Cart</h2>
+    <ul id="cart-items"></ul>
+    <p id="total">Total: ₹0</p>
+  </section>
+
+  <footer>
+    <p>© 2025 MyShop. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
